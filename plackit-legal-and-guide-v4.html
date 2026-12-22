@@ -1,0 +1,1200 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>使用手册与合规中心 | Guide &amp; Legal — 晓得布 Plackit</title>
+  <meta name="description" content="晓得布（Plackit）详细使用手册、隐私政策与服务条款 | Plackit Detailed User Guide, Privacy Policy &amp; Terms of Service by Dipturus Lab (笑鳐实验室)" />
+  <style>
+    :root {
+      --bg: #FAF8F3;
+      --surface: #FFFFFF;
+      --text: #2C2A29;
+      --text-muted: #6E6A66;
+      --border: #EAE4D9;
+      --accent: #D97745;
+      --accent-soft: #FBF0EA;
+      --badge-bg: #F3EFE8;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+      font-size: 15px;
+      padding: 32px 16px 64px;
+    }
+
+    .container {
+      max-width: 880px;
+      margin: 0 auto;
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 11px;
+      background: var(--accent);
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 19px;
+      letter-spacing: -0.5px;
+      box-shadow: 0 4px 12px rgba(217, 119, 69, 0.22);
+    }
+
+    .brand-title {
+      font-size: 18px;
+      font-weight: 700;
+      line-height: 1.25;
+    }
+
+    .brand-sub {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      background: var(--badge-bg);
+      padding: 4px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+    }
+
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .lang-btn.active {
+      background: var(--surface);
+      color: var(--accent);
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+    }
+
+    /* Main Tabs */
+    .doc-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 18px;
+      background: var(--badge-bg);
+      padding: 6px;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+    }
+
+    .doc-tab {
+      flex: 1 1 140px;
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      font-size: 14px;
+      font-weight: 600;
+      padding: 10px 16px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      text-align: center;
+    }
+
+    .doc-tab:hover {
+      color: var(--text);
+    }
+
+    .doc-tab.active {
+      background: var(--surface);
+      color: var(--accent);
+      box-shadow: 0 2px 8px rgba(44, 42, 41, 0.06);
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 36px 40px;
+      box-shadow: 0 8px 30px rgba(44, 42, 41, 0.03);
+    }
+
+    @media (max-width: 640px) {
+      .card {
+        padding: 24px 20px;
+      }
+      body {
+        padding: 20px 12px 48px;
+      }
+      .doc-tab {
+        font-size: 13px;
+        padding: 9px 10px;
+      }
+    }
+
+    h1 {
+      font-size: 26px;
+      font-weight: 700;
+      margin-bottom: 12px;
+      color: var(--text);
+    }
+
+    .meta-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 16px;
+      font-size: 13px;
+      color: var(--text-muted);
+      padding-bottom: 20px;
+      margin-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .meta-item strong {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    .intro {
+      background: var(--accent-soft);
+      border-left: 3px solid var(--accent);
+      padding: 14px 18px;
+      border-radius: 0 10px 10px 0;
+      margin-bottom: 24px;
+      font-size: 14.5px;
+    }
+
+    .toc-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 18px;
+      margin-bottom: 24px;
+      font-size: 13.5px;
+    }
+
+    .toc-title {
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: var(--text);
+    }
+
+    .toc-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 14px;
+    }
+
+    h2 {
+      font-size: 18px;
+      font-weight: 700;
+      margin-top: 30px;
+      margin-bottom: 10px;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    h2::before {
+      content: "";
+      display: inline-block;
+      width: 4px;
+      height: 16px;
+      background: var(--accent);
+      border-radius: 2px;
+    }
+
+    h3 {
+      font-size: 15.5px;
+      font-weight: 600;
+      margin-top: 18px;
+      margin-bottom: 6px;
+      color: var(--text);
+    }
+
+    p {
+      margin-bottom: 12px;
+      color: var(--text);
+    }
+
+    ul, ol {
+      margin: 8px 0 14px 22px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    li ul {
+      margin-top: 6px;
+      margin-bottom: 6px;
+    }
+
+    .note {
+      font-size: 13.5px;
+      color: var(--text-muted);
+      font-style: italic;
+    }
+
+    .highlight-box {
+      background: var(--badge-bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 18px;
+      margin: 14px 0;
+      font-size: 14px;
+    }
+
+    .tip-box {
+      background: var(--accent-soft);
+      border: 1px solid #F0D6C7;
+      border-radius: 10px;
+      padding: 12px 16px;
+      margin: 14px 0;
+      font-size: 13.5px;
+    }
+
+    .step-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      margin: 16px 0 22px;
+    }
+
+    .step-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+    }
+
+    .step-num {
+      display: inline-block;
+      background: var(--accent);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+
+    .step-card > strong {
+      display: block;
+      margin-bottom: 4px;
+      font-size: 14.5px;
+    }
+
+    .step-card p {
+      font-size: 13.5px;
+      color: var(--text-muted);
+      margin-bottom: 0;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 14px 0 20px;
+      font-size: 14px;
+    }
+
+    table th:nth-child(1), table td:nth-child(1) {
+      min-width: 88px;
+      white-space: nowrap;
+    }
+
+    table th:nth-child(2), table td:nth-child(2) {
+      min-width: 96px;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    th, td {
+      border: 1px solid var(--border);
+      padding: 10px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--badge-bg);
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 28px;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .tab-panel {
+      display: none;
+    }
+
+    .tab-panel.active {
+      display: block;
+    }
+
+    .lang-section {
+      display: none;
+    }
+
+    .lang-section.active {
+      display: block;
+    }
+  
+    /* Pure CSS Radio Controls (works even when JavaScript is disabled in iOS Quick Look) */
+    .state-input {
+      position: absolute;
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    /* Tab active styling */
+    #tab-r-guide:checked ~ .container .doc-tabs label[for="tab-r-guide"],
+    #tab-r-privacy:checked ~ .container .doc-tabs label[for="tab-r-privacy"],
+    #tab-r-terms:checked ~ .container .doc-tabs label[for="tab-r-terms"] {
+      background: var(--surface);
+      color: var(--accent);
+      box-shadow: 0 2px 8px rgba(44, 42, 41, 0.06);
+    }
+
+    /* Tab panel visibility */
+    #tab-r-guide:checked ~ .container #tab-guide,
+    #tab-r-privacy:checked ~ .container #tab-privacy,
+    #tab-r-terms:checked ~ .container #tab-terms {
+      display: block;
+    }
+
+    /* Language active button styling */
+    #lang-r-zh:checked ~ .container .lang-switch label[for="lang-r-zh"],
+    #lang-r-en:checked ~ .container .lang-switch label[for="lang-r-en"] {
+      background: var(--surface);
+      color: var(--accent);
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+    }
+
+    /* Language content visibility */
+    #lang-r-zh:checked ~ .container .lang-zh {
+      display: block;
+    }
+    #lang-r-en:checked ~ .container .lang-en {
+      display: block;
+    }
+    #lang-r-zh:checked ~ .container .lang-en,
+    #lang-r-en:checked ~ .container .lang-zh {
+      display: none;
+    }
+
+    /* Language labels in tabs */
+    #lang-r-zh:checked ~ .container .lang-label-zh { display: inline; }
+    #lang-r-zh:checked ~ .container .lang-label-en { display: none; }
+    #lang-r-en:checked ~ .container .lang-label-zh { display: none; }
+    #lang-r-en:checked ~ .container .lang-label-en { display: inline; }
+
+    /* Ensure label behaves like button */
+    label.doc-tab, label.lang-btn {
+      display: inline-block;
+      user-select: none;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+  </style>
+</head>
+<body>
+  <input type="radio" name="doc_tab" id="tab-r-guide" class="state-input" checked />
+  <input type="radio" name="doc_tab" id="tab-r-privacy" class="state-input" />
+  <input type="radio" name="doc_tab" id="tab-r-terms" class="state-input" />
+  <input type="radio" name="doc_lang" id="lang-r-zh" class="state-input" checked />
+  <input type="radio" name="doc_lang" id="lang-r-en" class="state-input" />
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="brand-icon">P</div>
+        <div>
+          <div class="brand-title">晓得布 · Plackit</div>
+          <div class="brand-sub">笑鳐实验室 / Dipturus Lab</div>
+        </div>
+      </div>
+      <div class="lang-switch" role="tablist" aria-label="Language Switch">
+        <label for="lang-r-zh" class="lang-btn">简体中文</label>
+        <label for="lang-r-en" class="lang-btn">English</label>
+      </div>
+    </header>
+
+    <nav class="doc-tabs" role="tablist" aria-label="Document Tabs">
+      <label for="tab-r-guide" class="doc-tab">
+        <span class="lang-label-zh">使用手册</span>
+        <span class="lang-label-en">User Guide</span>
+      </label>
+      <label for="tab-r-privacy" class="doc-tab">
+        <span class="lang-label-zh">隐私政策</span>
+        <span class="lang-label-en">Privacy Policy</span>
+      </label>
+      <label for="tab-r-terms" class="doc-tab">
+        <span class="lang-label-zh">服务条款</span>
+        <span class="lang-label-en">Terms of Service</span>
+      </label>
+    </nav>
+
+    <main class="card">
+      <!-- ==================== TAB 1: 详细使用手册 ==================== -->
+      <div id="tab-guide" class="tab-panel">
+        <!-- 使用手册 中文版 -->
+        <section class="lang-section lang-zh" lang="zh-CN">
+          <h1>详细使用手册（User Guide）</h1>
+          <div class="meta-grid">
+            <span class="meta-item"><strong>产品名称：</strong>晓得布（Plackit）</span>
+            <span class="meta-item"><strong>适用版本：</strong>v1.0</span>
+            <span class="meta-item"><strong>支持平台：</strong>iOS / Android / Windows</span>
+            <span class="meta-item"><strong>支持语言：</strong>简中 / 繁中 / EN / 日本語 / 한국어</span>
+            <span class="meta-item"><strong>联系支持：</strong><a href="mailto:support@dipturuslab.com">support@dipturuslab.com</a></span>
+          </div>
+
+          <div class="intro">
+            欢迎使用「晓得布（Plackit）」！本手册将带你全面了解双端角色配置、6 位码配对、15 分钟面对面建群房间、接收端常亮展示与 PIN 锁屏、发布端图文与定时管理、商业化版本差异及常见问题排错。
+          </div>
+
+          <div class="toc-box">
+            <div class="toc-title">手册目录</div>
+            <div class="toc-links">
+              <a href="#zh-g1">1. 快速上手</a>
+              <a href="#zh-g2">2. 配对与建群房间</a>
+              <a href="#zh-g3">3. 接收端（公告板端）</a>
+              <a href="#zh-g4">4. 发布端（发送端）</a>
+              <a href="#zh-g5">5. 屏蔽与可见性</a>
+              <a href="#zh-g6">6. 版本与订阅</a>
+              <a href="#zh-g7">7. 账号与多语言</a>
+              <a href="#zh-g8">8. 常见问题排错</a>
+            </div>
+          </div>
+
+          <h2 id="zh-g1">1. 快速上手（3 步完成部署）</h2>
+          <div class="step-grid">
+            <div class="step-card">
+              <span class="step-num">第 1 步</span>
+              <strong>选择使用模式与角色</strong>
+              <p>可先用「访客模式」免登录体验。将闲置手机/平板设为<strong>接收端（公告板端）</strong>，将随身设备设为<strong>发布端（发送端）</strong>。</p>
+            </div>
+            <div class="step-card">
+              <span class="step-num">第 2 步</span>
+              <strong>6 位编码秒配对</strong>
+              <p>在接收端查看专属 6 位配对码，在发布端输入该配对码即可完成连接；多人面对面互连可使用 15 分钟建群房间。</p>
+            </div>
+            <div class="step-card">
+              <span class="step-num">第 3 步</span>
+              <strong>发布并常亮展示</strong>
+              <p>发布文字、图片、置顶提醒或子待办清单，接收端即时大字展示，并支持语音播报（TTS）与待机时钟天气。</p>
+            </div>
+          </div>
+          <div class="tip-box">
+            <strong>摆放建议：</strong>接收端非常适合使用<strong>闲置手机/平板横屏摆放</strong>在客厅餐桌、玄关、床头或办公室前台，连接常插电源后即可作为全天候电子公告板使用。
+          </div>
+
+          <h2 id="zh-g2">2. 配对与面对面建群房间</h2>
+          <ul>
+            <li><strong>一对一 / 多对一 6 位编码配对：</strong>每个接收端可生成 6 位配对码。发布端输入配对码后即可向该公告板发送消息。如需防止他人误发，可在接收端重置配对码或屏蔽指定发送方。</li>
+            <li><strong>面对面多对多建群房间（15 分钟倒计时）：</strong>
+              <ol>
+                <li>任意一台设备发起「面对面建群房间」，系统会生成临时房间码并开启 <strong>15 分钟倒计时</strong>。</li>
+                <li>其他在场成员在 15 分钟内输入同一房间码，即可快速互相加入、互发公告。</li>
+                <li>倒计时结束后房间将自动失效并由服务端定期清理，无需手动解散，保护临时聚会或办公协作隐私。</li>
+              </ol>
+            </li>
+          </ul>
+
+          <h2 id="zh-g3">3. 接收端（公告板端）功能详解</h2>
+          <ul>
+            <li><strong>常亮展示（Keep Screen Awake）：</strong>处于看板主界面时，应用会请求系统保持屏幕常亮，避免反复解锁看通知。</li>
+            <li><strong>置顶提醒：</strong>将重要事项（如“今晚 7 点取快递”“记得吃药”“门锁未关”）设为置顶后，该卡片会固定在看板最上方，不会被后续普通通知挤走。</li>
+            <li><strong>标签筛选与管理：</strong>看板顶部提供标签筛选栏，支持按分类快速过滤公告。你可以在标签管理中<strong>新增自定义标签</strong>，也可以<strong>删除不再需要的自定义或默认标签</strong>。</li>
+            <li><strong>子待办清单（Sub-Checklist）：</strong>公告内可附带多项可勾选子任务（例如买菜清单、出行打包、门店开店检查项），家庭成员或同事直接在公告板上点按勾选即可。</li>
+            <li><strong>语音播报（TTS）：</strong>点击公告卡片上的播报图标，应用会调用设备系统自带的文字转语音（TTS）引擎大声读出内容，适合长辈阅读困难、做饭双手不便或照看小孩的场景。</li>
+            <li><strong>待机屏保时钟与天气：</strong>看板空闲一段时间后会进入极简屏保界面，展示大字时钟与实时天气（天气数据由 <strong>Open-Meteo</strong> 提供）。你可以选择授予位置权限自动获取当前城市天气，或手动输入城市名称。</li>
+            <li><strong>4 位 PIN 锁屏防误触：</strong>在设置中开启 4 位 PIN 锁屏后，他人点击屏幕无法随意退出看板或修改设置，避免小孩或访客误触。
+              <ul>
+                <li><strong>Android 进阶功能：</strong>配合 Android 系统级<strong>「屏幕固定（Screen Pinning）」</strong>使用，可将设备锁定在晓得布看板界面，实现接近专用信息屏的体验。</li>
+              </ul>
+            </li>
+          </ul>
+
+          <h2 id="zh-g4">4. 发布端（发送端）功能详解</h2>
+          <ul>
+            <li><strong>群发公告：</strong>一次编辑即可向所有已配对的目标接收端同步发送通知，省去在多个聊天群里反复转发的麻烦。</li>
+            <li><strong>图片与拍照上传：</strong>支持直接调用相机拍照或从相册选图附加到公告。应用会在上传前<strong>自动进行图片压缩</strong>，既保证看板清晰度，又节省流量与加载时间。</li>
+            <li><strong>快捷常用语：</strong>将高频发送的内容（如“到家了”“饭做好了”“请来前台一下”“记得带伞”）保存为快捷常用语，下次发公告一键填入。</li>
+            <li><strong>定时发布与过期下线：</strong>
+              <ul>
+                <li><strong>定时发布：</strong>提前编辑好提醒，设定未来的展示时间，到点自动出现在接收端看板。</li>
+                <li><strong>过期时间：</strong>为临时通知（如“今天下午停水”“取餐码 108”）设置过期时间，到期后自动从看板移除，保持画面清爽。</li>
+              </ul>
+            </li>
+          </ul>
+
+          <h2 id="zh-g5">5. 可见性控制与发布端屏蔽</h2>
+          <div class="table-wrap"><table>
+            <thead>
+              <tr>
+                <th>功能</th>
+                <th>模式选项</th>
+                <th>作用说明</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>发布端可见性控制</strong></td>
+                <td>全部 / 仅指定 / 仅自己（私密）</td>
+                <td><strong>全部：</strong>同一接收端的所有绑定其他发布者可见；<strong>仅指定：</strong>同一发布者的仅指定已绑定发布者可见；<strong>仅自己（私密）：</strong>任何其他发布者都不可见。<em>在任何模式下，当前选定的接收者均不受影响，正常接收公告。</em></td>
+              </tr>
+              <tr>
+                <td><strong>发布端屏蔽机制</strong></td>
+                <td>软隐藏 / 硬屏蔽</td>
+                <td><strong>针对发布端能否看到其他发布端发出的消息。</strong><strong>软隐藏：</strong>在当前发布端视图中暂时隐藏其他指定发布端发出的消息，方便日后恢复；<strong>硬屏蔽：</strong>屏蔽其他指定发布端，使其发出的消息不再对当前发布端可见。<em>接收端在配对后无法主动屏蔽。</em></td>
+              </tr>
+            </tbody>
+          </table></div>
+
+          <h2 id="zh-g6">6. 商业化分层与权益对比</h2>
+          <div class="table-wrap"><table>
+            <thead>
+              <tr>
+                <th>版本</th>
+                <th>付费方式</th>
+                <th>核心权益与说明</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>免费版</strong></td>
+                <td>免费使用</td>
+                <td>支持访客免登录本地使用、6 位码配对与基础双端功能；<strong>接收端与发布端均包含第三方广告</strong>。</td>
+              </tr>
+              <tr>
+                <td><strong>Pro 版</strong></td>
+                <td>一次买断</td>
+                <td>一次性付费解锁指定高级权益（具体以各应用商店及应用内购买页面说明为准）。</td>
+              </tr>
+              <tr>
+                <td><strong>云端订阅</strong></td>
+                <td>周期自动续订</td>
+                <td>解锁<strong>远端跨设备同步、历史消息留存、5 秒极速轮询</strong>及去广告等增强云端服务。可在对应应用商店的订阅管理中随时取消。</td>
+              </tr>
+            </tbody>
+          </table></div>
+
+          <h2 id="zh-g7">7. 账号管理、数据与多语言</h2>
+          <ul>
+            <li><strong>访客模式 vs 邮箱账号：</strong>不注册即可在访客模式本地使用，别名、标签、屏蔽列表与偏好设置均保存在本机。注册并登录邮箱账号后，开启远端同步可将相关数据加密同步至云端（Supabase）。</li>
+            <li><strong>退出重置与永久注销账号：</strong>
+              <ul>
+                <li><strong>退出重置：</strong>在设置中选择退出登录并重置本地状态，可清除当前设备上的缓存与偏好设置。</li>
+                <li><strong>永久注销/删除账号：</strong>进入 <strong>「设置 → 账号与隐私 → 永久注销/删除账号」</strong> 并确认，系统将永久删除你的邮箱账号凭据及云端关联的所有同步数据与图片，操作不可恢复。</li>
+              </ul>
+            </li>
+            <li><strong>多语言支持：</strong>应用支持<strong>简体中文、繁体中文、English、日本語、한국어</strong>，可在设置中随时切换。</li>
+          </ul>
+
+          <h2 id="zh-g8">8. 常见问题与排错（FAQ）</h2>
+          <h3>Q1：免费版不想注册账号，可以使用全部基础功能吗？</h3>
+          <p>可以。访客模式无需注册即可直接使用本地看板与核心配对体验；只有需要跨设备远端同步、历史留存或账号绑定权益时才需要登录邮箱账号。</p>
+          <h3>Q2：为什么收不到新公告或同步有延迟？</h3>
+          <p>请依次检查：① 接收端与发布端是否都已联网；② 接收端是否被系统省电策略限制了后台运行；③ 6 位配对码是否一致且未被发布端误设为「软隐藏/硬屏蔽」。如需跨网络更稳定、更快的同步，可开启云端订阅（支持 5 秒极速轮询）。</p>
+          <h3>Q3：语音播报（TTS）没有声音怎么办？</h3>
+          <p>请检查设备是否处于静音模式、媒体音量是否调大，以及系统设置中是否已安装对应语言（如中文/英文/日文/韩文）的语音合成引擎包。</p>
+          <h3>Q4：待机时钟不显示天气怎么办？</h3>
+          <p>天气数据来自 Open-Meteo，需要联网获取。如未授予位置权限，可在设置中改为手动输入城市名称。</p>
+          <h3>Q5：Android 屏幕固定后怎么退出？</h3>
+          <p>通常可通过长按「返回 + 多任务」键（或从屏幕底部上滑并按住，具体取决于你的 Android 品牌与手势设置）退出屏幕固定；如开启了应用内 4 位 PIN 锁屏，需先输入正确 PIN 码。</p>
+          <h3>Q6：如何联系开发者或反馈问题？</h3>
+          <p>请发送邮件至 <a href="mailto:support@dipturuslab.com">support@dipturuslab.com</a>，建议附上你的设备型号、系统版本和问题截图，我们会尽快协助处理。</p>
+        </section>
+
+        <!-- Detailed User Guide English Version -->
+        <section class="lang-section lang-en" lang="en">
+          <h1>Detailed User Guide</h1>
+          <div class="meta-grid">
+            <span class="meta-item"><strong>App Name:</strong> Plackit (晓得布)</span>
+            <span class="meta-item"><strong>Version:</strong> v1.0</span>
+            <span class="meta-item"><strong>Platforms:</strong> iOS / Android / Windows</span>
+            <span class="meta-item"><strong>Languages:</strong> 简中 / 繁中 / EN / 日本語 / 한국어</span>
+            <span class="meta-item"><strong>Support:</strong> <a href="mailto:support@dipturuslab.com">support@dipturuslab.com</a></span>
+          </div>
+
+          <div class="intro">
+            Welcome to Plackit (晓得布)! This detailed guide walks you through device roles, 6-digit pairing, 15-minute face-to-face group rooms, Receiver always-on display &amp; PIN lock, Sender rich posts &amp; scheduling, plan tiers, and troubleshooting.
+          </div>
+
+          <div class="toc-box">
+            <div class="toc-title">Table of Contents</div>
+            <div class="toc-links">
+              <a href="#en-g1">1. Quick Start</a>
+              <a href="#en-g2">2. Pairing &amp; Group Rooms</a>
+              <a href="#en-g3">3. Receiver (Board Mode)</a>
+              <a href="#en-g4">4. Sender Mode</a>
+              <a href="#en-g5">5. Visibility &amp; Blocking</a>
+              <a href="#en-g6">6. Plans &amp; Tiers</a>
+              <a href="#en-g7">7. Account &amp; Languages</a>
+              <a href="#en-g8">8. FAQ &amp; Troubleshooting</a>
+            </div>
+          </div>
+
+          <h2 id="en-g1">1. Quick Start (3 Steps)</h2>
+          <div class="step-grid">
+            <div class="step-card">
+              <span class="step-num">Step 1</span>
+              <strong>Pick Mode &amp; Role</strong>
+              <p>Start immediately in <strong>Guest Mode</strong>. Set a spare phone/tablet as <strong>Receiver (Board)</strong> and your daily device as <strong>Sender</strong>.</p>
+            </div>
+            <div class="step-card">
+              <span class="step-num">Step 2</span>
+              <strong>6-Digit Pairing</strong>
+              <p>Find the 6-digit code on the Receiver screen and enter it on the Sender device. For groups, launch a 15-minute temporary room.</p>
+            </div>
+            <div class="step-card">
+              <span class="step-num">Step 3</span>
+              <strong>Post &amp; Display</strong>
+              <p>Send text, photos, pinned alerts, or sub-checklists. The Receiver displays them in large, clear cards with TTS and standby clock/weather.</p>
+            </div>
+          </div>
+          <div class="tip-box">
+            <strong>Placement Tip:</strong> Mount or place a spare phone/tablet in <strong>landscape mode</strong> on a kitchen counter, entryway, desk, or front counter while plugged into power for an effortless always-on bulletin board.
+          </div>
+
+          <h2 id="en-g2">2. Pairing &amp; Face-to-Face Group Rooms</h2>
+          <ul>
+            <li><strong>6-Digit Pairing Code:</strong> Each Receiver generates a 6-digit pairing code. Enter it on any Sender device to connect and send notices. You can reset the code or block specific senders anytime.</li>
+            <li><strong>15-Minute Face-to-Face Group Rooms:</strong>
+              <ol>
+                <li>Start a group room on any device to generate a temporary code with a <strong>15-minute countdown</strong>.</li>
+                <li>Nearby participants enter the same code within 15 minutes to join and broadcast notices to each other.</li>
+                <li>Once the timer expires, the room closes and is automatically purged server-side for privacy.</li>
+              </ol>
+            </li>
+          </ul>
+
+          <h2 id="en-g3">3. Receiver (Board Mode) Features</h2>
+          <ul>
+            <li><strong>Always-On Display:</strong> Keeps the screen awake while the board is open so important updates stay visible at a glance.</li>
+            <li><strong>Pinned Reminders:</strong> Pin critical notices to the top of the board so they aren't pushed down by newer updates.</li>
+            <li><strong>Tag Filtering &amp; Management:</strong> Quickly filter announcements by tags. You can <strong>create custom tags</strong> and <strong>delete unused custom or default tags</strong>.</li>
+            <li><strong>Sub-Checklists:</strong> Attach actionable sub-tasks right inside a notice (groceries, chores, opening checklists) and check them off directly on the board.</li>
+            <li><strong>Text-to-Speech (TTS):</strong> Tap the speaker icon on a notice to read it aloud using the device's system voice synthesis—ideal for seniors or hands-free home routines.</li>
+            <li><strong>Standby Clock &amp; Weather:</strong> Switches to a minimalist desk clock with live weather when idle (powered by <strong>Open-Meteo</strong>). Grant location permission for automatic lookup or enter a city manually.</li>
+            <li><strong>4-Digit PIN Lock:</strong> Protects the board from accidental taps by kids or guests.
+              <ul>
+                <li><strong>Android Screen Pinning:</strong> Combine the PIN lock with Android's system-level <strong>Screen Pinning</strong> for a dedicated kiosk-like experience.</li>
+              </ul>
+            </li>
+          </ul>
+
+          <h2 id="en-g4">4. Sender Mode Features</h2>
+          <ul>
+            <li><strong>Broadcast Announcements:</strong> Compose once and deliver to all paired Receiver boards simultaneously.</li>
+            <li><strong>Camera &amp; Photo Uploads:</strong> Snap a photo or pick one from your library. Images are <strong>automatically compressed</strong> before uploading to save bandwidth and load faster.</li>
+            <li><strong>Quick Phrases:</strong> Save frequently sent messages (e.g., "I'm home," "Dinner is ready," "Bring an umbrella") for one-tap posting.</li>
+            <li><strong>Scheduled &amp; Expiring Posts:</strong>
+              <ul>
+                <li><strong>Scheduled:</strong> Write reminders ahead of time and choose when they appear on the board.</li>
+                <li><strong>Expiration:</strong> Set an expiry time on temporary notices so outdated cards clear automatically.</li>
+              </ul>
+            </li>
+          </ul>
+
+          <h2 id="en-g5">5. Visibility &amp; Sender Blocking</h2>
+          <div class="table-wrap"><table>
+            <thead>
+              <tr>
+                <th>Feature</th>
+                <th>Options</th>
+                <th>How It Works</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Sender Visibility</strong></td>
+                <td>All / Selected / Only Me (Private)</td>
+                <td><strong>All:</strong> visible to all other paired senders under the same receiver. <strong>Selected:</strong> visible only to designated paired senders of the same sender. <strong>Only Me (Private):</strong> not visible to any other sender. <em>In all modes, the currently selected receiver(s) are unaffected and receive announcements normally.</em></td>
+              </tr>
+              <tr>
+                <td><strong>Sender Blocking</strong></td>
+                <td>Soft Hide / Hard Block</td>
+                <td><strong>Controls whether a Sender can see messages posted by other Senders.</strong> <strong>Soft Hide:</strong> temporarily hides messages from other designated Senders in your view for easy restoration later; <strong>Hard Block:</strong> blocks other designated Senders so their messages are no longer visible to you. <em>Receivers cannot actively block after pairing.</em></td>
+              </tr>
+            </tbody>
+          </table></div>
+
+          <h2 id="en-g6">6. Plans &amp; Tiers</h2>
+          <div class="table-wrap"><table>
+            <thead>
+              <tr>
+                <th>Tier</th>
+                <th>Billing</th>
+                <th>Included Features</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Free Tier</strong></td>
+                <td>Free</td>
+                <td>Local Guest Mode, 6-digit pairing, and core features; <strong>includes third-party ads on both Receiver and Sender sides</strong>.</td>
+              </tr>
+              <tr>
+                <td><strong>Pro</strong></td>
+                <td>One-Time Purchase</td>
+                <td>Single payment to unlock designated advanced features (see app store listing for details).</td>
+              </tr>
+              <tr>
+                <td><strong>Cloud Subscription</strong></td>
+                <td>Auto-Renewing</td>
+                <td>Unlocks <strong>remote cross-device sync, history retention, 5s fast polling</strong>, and ad removal. Manage or cancel anytime in your app store settings.</td>
+              </tr>
+            </tbody>
+          </table></div>
+
+          <h2 id="en-g7">7. Account, Data &amp; Languages</h2>
+          <ul>
+            <li><strong>Guest Mode vs. Email Account:</strong> Use core features locally without signing up (alias, tags, block list, and preferences remain on your device). Sign in with an email account and enable cloud sync to securely sync data via Supabase.</li>
+            <li><strong>Reset &amp; Permanent Account Deletion:</strong>
+              <ul>
+                <li><strong>Log Out / Reset:</strong> Clears local caches and preferences on the current device.</li>
+                <li><strong>Delete Account:</strong> Go to <strong>Settings → Account &amp; Privacy → Delete Account</strong> inside the app and confirm. This permanently deletes your account credentials and associated cloud data/images.</li>
+              </ul>
+            </li>
+            <li><strong>Languages:</strong> Supports <strong>Simplified Chinese, Traditional Chinese, English, Japanese, and Korean</strong>.</li>
+          </ul>
+
+          <h2 id="en-g8">8. FAQ &amp; Troubleshooting</h2>
+          <h3>Q1: Can I use core features without registering?</h3>
+          <p>Yes. Guest Mode lets you use the local notice board and core pairing features with no account required.</p>
+          <h3>Q2: Why aren't new notices showing up immediately?</h3>
+          <p>Check that both devices have internet access, the Receiver isn't throttled by battery-saver limits, the 6-digit pairing code matches, and the other sender isn't set to Soft Hide or Hard Block. For faster cross-network delivery (5s fast polling), consider the Cloud Subscription.</p>
+          <h3>Q3: Text-to-Speech (TTS) has no sound. What should I check?</h3>
+          <p>Verify the device isn't muted, media volume is up, and the corresponding language voice pack is installed in your OS settings.</p>
+          <h3>Q4: Weather isn't showing on the standby clock.</h3>
+          <p>Live weather is fetched from Open-Meteo and requires internet access. If location permission is disabled, enter a city name manually in settings.</p>
+          <h3>Q5: How do I exit Android Screen Pinning?</h3>
+          <p>Typically press and hold Back + Overview (or swipe up and hold, depending on your Android device). If the 4-digit PIN lock is active, enter your PIN first.</p>
+          <h3>Q6: How do I reach support?</h3>
+          <p>Email <a href="mailto:support@dipturuslab.com">support@dipturuslab.com</a> with your device model, OS version, and screenshots so we can help quickly.</p>
+        </section>
+      </div>
+
+      <!-- ==================== TAB 2: 隐私政策 ==================== -->
+      <div id="tab-privacy" class="tab-panel">
+        <!-- 隐私政策 中文版 -->
+        <section class="lang-section lang-zh" lang="zh-CN">
+          <h1>隐私政策（Privacy Policy）</h1>
+          <div class="meta-grid">
+            <span class="meta-item"><strong>产品名称：</strong>晓得布（Plackit）</span>
+            <span class="meta-item"><strong>开发者：</strong>笑鳐实验室（Dipturus Lab）</span>
+            <span class="meta-item"><strong>版本：</strong>1.0</span>
+            <span class="meta-item"><strong>生效日期：</strong>2026 年 12 月 22 日</span>
+            <span class="meta-item"><strong>联系邮箱：</strong><a href="mailto:support@dipturuslab.com">support@dipturuslab.com</a></span>
+          </div>
+
+          <div class="intro">
+            感谢您使用「晓得布（Plackit）」。笑鳐实验室（Dipturus Lab）尊重并重视您的隐私。本隐私政策说明在您使用本应用（Google Play Store、Apple App Store、Microsoft Store）时，我们如何收集、使用、存储、共享及保护您的信息，以及您在不同司法辖区享有的隐私权利。
+          </div>
+
+          <h2>1. 数据处理原则：本地优先与同步可选</h2>
+          <ul>
+            <li><strong>访客模式（本地使用）：</strong>您无需注册账号即可在设备本地使用核心功能。您的公告、别名、自定义/默认标签、屏蔽列表、快捷常用语及偏好设置均存储在您的设备本地，不会上传至云端（除非您主动开启云端同步）。</li>
+            <li><strong>账号与云端同步模式：</strong>当您通过电子邮箱注册登录，或主动使用 6 位编码配对、面对面建群房间、远端同步、历史消息留存等云端功能时，相关数据会经加密传输并存储于我们托管的云端服务（Supabase）。</li>
+          </ul>
+
+          <h2>2. 我们收集的信息及用途</h2>
+          <p>根据您使用的功能与版本（免费版 / Pro / 云端订阅），我们可能处理以下信息：</p>
+          <ol>
+            <li><strong>账号信息：</strong>当您使用邮箱注册或登录时，我们收集您的<strong>电子邮箱地址</strong>及经过安全哈希处理的认证凭据，用于身份验证、账号找回、云端同步与客户支持。我们不强制收集您的真实姓名或手机号码。</li>
+            <li><strong>用户主动提交的内容与配对数据：</strong>您发布或接收的公告文本、置顶提醒、子待办清单、自定义标签、快捷常用语、可见性设置（全部 / 私密 / 仅指定）、屏蔽列表、6 位配对码及临时面对面建群房间记录（15 分钟有效期，过期后按规则自动清理）。</li>
+            <li><strong>图片与媒体文件：</strong>当您主动拍照或从相册选择图片附加到公告时，应用会对图片进行压缩并上传至私有云端存储空间（Private Storage），仅用于向您授权配对的接收端展示。</li>
+            <li><strong>天气与位置信息：</strong>当您开启待机屏保时钟的天气功能时，应用会向第三方天气服务 <strong>Open-Meteo</strong> 发送您主动授权的粗略位置信息或手动输入的地点名称，以获取天气预报。我们不会在后台持续追踪您的精确位置。</li>
+            <li><strong>广告与设备标识符（仅限免费版）：</strong>为支持应用免费提供服务，<strong>免费版的接收端（公告板端）与发布端（发送端）均接入了第三方广告服务</strong>。在您使用免费版时，第三方广告合作伙伴可能会收集以下信息用于广告展示、频次控制、反作弊及效果衡量：
+              <ul>
+                <li>设备标识符（如 Apple IDFA、Google 广告 ID / AAID，取决于您的系统授权）；</li>
+                <li>大致地理位置（通常基于 IP 地址推断）、设备型号、操作系统版本、语言设置；</li>
+                <li>广告交互数据（如展示、点击记录）及基础应用性能/崩溃日志。</li>
+              </ul>
+              <p class="note">注：购买 Pro 或订阅云端方案后，相应权益将移除或减少广告展示（具体以应用内说明为准）。</p>
+            </li>
+            <li><strong>内购与订阅状态：</strong>Pro 一次买断与云端订阅交易由 Google Play、Apple App Store 或 Microsoft Store 直接处理。我们<strong>不会</strong>接触或存储您的银行卡号等支付敏感信息，仅接收商店返回的购买状态凭据以解锁对应权益。</li>
+          </ol>
+
+          <h2>3. 设备权限说明</h2>
+          <p>应用仅在您使用对应功能时申请必要权限，您可随时在设备系统设置中撤回授权：</p>
+          <ul>
+            <li><strong>相机 / 相册权限：</strong>用于拍照或选择图片上传至公告。</li>
+            <li><strong>位置权限（可选）：</strong>仅在您选择自动获取当前城市天气时申请，亦可改为手动输入地点。</li>
+            <li><strong>网络权限：</strong>用于云端同步、6 位编码配对、获取天气、加载广告及验证内购状态。</li>
+            <li><strong>屏幕常亮与屏幕固定（Android）：</strong>用于公告板端保持常亮展示及配合 4 位 PIN 锁屏防误触。</li>
+            <li><strong>语音播报（TTS）：</strong>调用系统/设备端文字转语音能力播报公告。</li>
+            <li><strong>应用跟踪透明度（iOS ATT，如适用）：</strong>用于询问您是否允许广告合作伙伴跨应用跟踪以提供更相关的广告；即使您拒绝，仍可正常使用应用（将仅展示非个性化/上下文广告）。</li>
+          </ul>
+
+          <h2>4. 信息共享与第三方服务</h2>
+          <p>我们<strong>不会</strong>出售您的个人信息。仅在提供服务、展示广告或履行法律义务所必需的范围内，我们可能与以下对象共享或委托处理必要信息：</p>
+          <ul>
+            <li><strong>Supabase：</strong>提供身份认证（Auth）、数据库（Database）、私有图片存储（Storage）及实时同步（Realtime）。</li>
+            <li><strong>Open-Meteo：</strong>提供待机屏保所需的天气预报数据。</li>
+            <li><strong>第三方广告合作伙伴：</strong>在免费版接收端与发布端提供广告服务，其数据处理同时受各自隐私政策约束。</li>
+            <li><strong>应用商店平台（Google、Apple、Microsoft）：</strong>处理应用分发、更新及内购/订阅结算。</li>
+            <li><strong>法律与合规披露：</strong>在适用法律要求或有权机关合法要求下，我们可能依法披露必要信息。</li>
+            <li><strong>您主动分享的内容：</strong>您设为「全部」公告对同一接收端的所有绑定其他发布者可见；「仅指定」公告仅对同一发布者的指定已绑定发布者可见；「仅自己（私密）」公告对任何其他发布者均不可见（上述任何模式下，当前选定的接收者均不受影响，正常接收公告）。</li>
+          </ul>
+
+          <h2>5. 数据存储、安全与留存</h2>
+          <ul>
+            <li><strong>安全措施：</strong>云端数据传输均采用 HTTPS/TLS 加密，并配合数据库行级安全策略（RLS）与私有存储桶权限控制。但互联网传输不存在绝对安全，请妥善保管您的账号密码、配对码及 PIN 码。</li>
+            <li><strong>保留期限：</strong>
+              <ul>
+                <li>本地数据由设备系统保管，您可在 App 内执行重置或通过卸载应用清除；</li>
+                <li>面对面建群房间默认有效期为 15 分钟，到期后自动清理；</li>
+                <li>定时/过期公告及图片随公告生命周期与您的套餐权益按策略留存或清理；</li>
+                <li>账号注销后，您的身份凭据及关联的云端用户数据/图片将按流程永久删除。</li>
+              </ul>
+            </li>
+          </ul>
+
+          <h2>6. 您的权利与账号注销</h2>
+          <p>根据您所在司法辖区的适用法律（如 GDPR、CCPA 或其他隐私法规），您享有以下权利：</p>
+          <ul>
+            <li><strong>免注册本地使用：</strong>随时以访客模式使用应用。</li>
+            <li><strong>查看与更正：</strong>在 App 内查看、编辑或删除您发布的公告与本地偏好设置。</li>
+            <li><strong>管理广告与跟踪偏好：</strong>您可在 iOS「设置 → 隐私与安全性 → 跟踪」或 Android「设置 → Google → 广告」中重置或限制广告标识符/个性化广告。</li>
+            <li><strong>永久注销/删除账号（应用内自助）：</strong></li>
+          </ul>
+          <div class="highlight-box">
+            操作路径：<strong>App 内「设置 → 账号与隐私 → 永久注销/删除账号」</strong>，确认后账号与关联云端数据将被永久删除且不可恢复。
+          </div>
+          <ul>
+            <li><strong>法定数据权利与联系我们：</strong>如需行使数据访问、更正、删除、限制处理或数据可携等权利，或需要人工协助注销，请通过 <a href="mailto:support@dipturuslab.com">support@dipturuslab.com</a> 联系我们。</li>
+          </ul>
+
+          <h2>7. 儿童隐私</h2>
+          <p>本应用面向通用用户群体，并非专门面向 13 周岁（或您所在司法辖区规定的较低/较高法定年龄）以下儿童设计。我们不会刻意收集儿童的个人信息；如发现未经监护人同意收集了相关数据，我们将尽快予以删除。</p>
+
+          <h2>8. 政策更新</h2>
+          <p>我们可能因功能迭代或法规变化不时更新本隐私政策。更新后的版本将在本页面公示并修改生效日期；重大变更将在应用内予以提示。</p>
+        </section>
+
+        <!-- Privacy Policy English Version -->
+        <section class="lang-section lang-en" lang="en">
+          <h1>Privacy Policy</h1>
+          <div class="meta-grid">
+            <span class="meta-item"><strong>App Name:</strong> Plackit (晓得布)</span>
+            <span class="meta-item"><strong>Developer:</strong> Dipturus Lab (笑鳐实验室)</span>
+            <span class="meta-item"><strong>Version:</strong> 1.0</span>
+            <span class="meta-item"><strong>Effective Date:</strong> December 22, 2026</span>
+            <span class="meta-item"><strong>Contact:</strong> <a href="mailto:support@dipturuslab.com">support@dipturuslab.com</a></span>
+          </div>
+
+          <div class="intro">
+            Thank you for using Plackit (晓得布). Dipturus Lab respects your privacy and is committed to protecting your personal data. This Privacy Policy explains how we collect, use, store, share, and safeguard your information across Google Play Store, Apple App Store, and Microsoft Store, as well as the privacy rights available to you globally.
+          </div>
+
+          <h2>1. Local-First Design &amp; Optional Cloud Sync</h2>
+          <ul>
+            <li><strong>Guest Mode (Local Use):</strong> You may use core features locally without registering an account. Your announcements, display alias, default/custom tags, block list, quick phrases, and preferences remain on your device unless you explicitly enable cloud sync.</li>
+            <li><strong>Account &amp; Cloud Sync Mode:</strong> When you sign up/sign in with an email address or use cloud-dependent features (such as 6-digit remote pairing, temporary group rooms, cross-device sync, and history retention), relevant data is transmitted over encrypted connections and stored on our cloud backend (Supabase).</li>
+          </ul>
+
+          <h2>2. Information We Collect &amp; How We Use It</h2>
+          <p>Depending on the features and tier you use (Free / Pro / Cloud Subscription), we may process:</p>
+          <ol>
+            <li><strong>Account Information:</strong> If you register or sign in via email, we collect your <strong>email address</strong> and securely hashed authentication credentials for authentication, account recovery, cloud sync, and support. We do not require your real name or phone number.</li>
+            <li><strong>User-Submitted Content &amp; Pairing Data:</strong> Text announcements, pinned reminders, sub-checklists, tags, quick phrases, visibility settings (All / Private / Selected), block lists, 6-digit pairing codes, and temporary face-to-face group room records (15-minute expiration, automatically cleaned after expiry).</li>
+            <li><strong>Images &amp; Media:</strong> When you capture or select a photo to attach to an announcement, it is compressed and uploaded to private cloud storage solely for delivery to your authorized paired receiver(s).</li>
+            <li><strong>Weather &amp; Location Information:</strong> When you enable the standby clock weather display, the app sends your voluntarily granted approximate location or manually entered place name to <strong>Open-Meteo</strong> to retrieve forecast data. We do not continuously track your precise background location.</li>
+            <li><strong>Advertising &amp; Device Identifiers (Free Tier Only):</strong> To keep the app free, <strong>third-party ads are displayed on both the Receiver (Board) and Sender sides of the Free tier</strong>. When using the Free tier, our third-party advertising partners may collect:
+              <ul>
+                <li>Device/advertising identifiers (such as Apple IDFA or Google Advertising ID / AAID, subject to your OS permissions);</li>
+                <li>Approximate location (typically inferred from IP address), device model, OS version, and language settings;</li>
+                <li>Ad interaction data (impressions, clicks) and basic diagnostic/crash data for fraud prevention, frequency capping, and ad measurement.</li>
+              </ul>
+              <p class="note">Note: Upgrading to Pro or a Cloud Subscription removes or adjusts ad display as described in the app.</p>
+            </li>
+            <li><strong>Purchases &amp; Subscriptions:</strong> Pro one-time purchases and cloud subscriptions are processed directly by Google Play, Apple App Store, or Microsoft Store. We <strong>do not</strong> collect or store your payment card details; we only receive purchase entitlement receipts to unlock features.</li>
+          </ol>
+
+          <h2>3. Device Permissions</h2>
+          <p>Plackit requests permissions only when required by specific features, and you can revoke them anytime in your device settings:</p>
+          <ul>
+            <li><strong>Camera / Photo Library:</strong> To take or attach photos to announcements.</li>
+            <li><strong>Location (Optional):</strong> Only if you choose automatic weather lookup; you may enter a city manually instead.</li>
+            <li><strong>Network / Internet:</strong> For pairing, cloud sync, weather retrieval, loading ads, and verifying purchases.</li>
+            <li><strong>Keep Screen Awake &amp; Screen Pinning (Android):</strong> To keep the bulletin board display active and support 4-digit PIN lock mode.</li>
+            <li><strong>Text-to-Speech (TTS):</strong> Uses system/on-device speech synthesis to read announcements aloud.</li>
+            <li><strong>App Tracking Transparency (iOS ATT, where applicable):</strong> Asks permission before allowing ad partners to track activity across other apps. Declining does not block app usage (you will receive non-personalized/contextual ads instead).</li>
+          </ul>
+
+          <h2>4. Information Sharing &amp; Third-Party Services</h2>
+          <p>We <strong>do not</strong> sell your personal data. We share or process information only as necessary with:</p>
+          <ul>
+            <li><strong>Supabase:</strong> Authentication, Database, Private Storage, and Realtime messaging.</li>
+            <li><strong>Open-Meteo:</strong> Weather data for the standby clock screensaver.</li>
+            <li><strong>Third-Party Advertising Partners:</strong> Serving ads on the Free tier (Receiver &amp; Sender sides), governed by their respective privacy policies.</li>
+            <li><strong>App Store Platforms (Google, Apple, Microsoft):</strong> App distribution and billing.</li>
+            <li><strong>Legal Compliance:</strong> When required by applicable law or valid legal process by competent authorities.</li>
+            <li><strong>User-Shared Content:</strong> Announcements set to "All" are visible to all other paired senders under the same receiver; "Selected" is visible only to designated paired senders; "Only Me (Private)" is hidden from all other senders (in all modes, the currently selected receiver(s) receive announcements normally).</li>
+          </ul>
+
+          <h2>5. Data Storage, Security &amp; Retention</h2>
+          <ul>
+            <li><strong>Security:</strong> Cloud data is encrypted in transit via HTTPS/TLS and protected with database Row Level Security (RLS) and private storage access controls. However, no internet transmission is completely impenetrable.</li>
+            <li><strong>Retention:</strong>
+              <ul>
+                <li>Local data is stored on your device and cleared via in-app reset or app uninstallation.</li>
+                <li>Temporary group rooms expire after 15 minutes and are automatically purged.</li>
+                <li>Scheduled/expired announcements and attached images are managed according to their lifecycle and your subscription tier.</li>
+                <li>Upon account deletion, your authentication record and associated cloud data/images are permanently deleted.</li>
+              </ul>
+            </li>
+          </ul>
+
+          <h2>6. Your Rights &amp; Account Deletion</h2>
+          <p>Depending on your jurisdiction (e.g., GDPR, CCPA, or other privacy laws), you have the right to:</p>
+          <ul>
+            <li><strong>Use Locally Without an Account:</strong> Use core features in Guest Mode.</li>
+            <li><strong>Access, Edit &amp; Manage:</strong> View, edit, or delete your announcements and preferences in the app.</li>
+            <li><strong>Control Ad Preferences:</strong> Reset your advertising ID or limit ad tracking via iOS <strong>Settings → Privacy &amp; Security → Tracking</strong> or Android <strong>Settings → Google → Ads</strong>.</li>
+            <li><strong>Permanent Account Deletion (In-App):</strong></li>
+          </ul>
+          <div class="highlight-box">
+            Path: <strong>Settings → Account &amp; Privacy → Delete Account</strong> inside the app. Once confirmed, all associated cloud data and images are permanently removed.
+          </div>
+          <ul>
+            <li><strong>Contact &amp; Statutory Rights:</strong> To exercise rights of access, correction, deletion, restriction, or data portability, contact <a href="mailto:support@dipturuslab.com">support@dipturuslab.com</a>.</li>
+          </ul>
+
+          <h2>7. Children's Privacy</h2>
+          <p>Plackit is intended for a general audience and is not directed to children under 13 (or the applicable legal age in your jurisdiction). We do not knowingly collect personal information from children. If we become aware of such collection without parental consent, we will delete it promptly.</p>
+
+          <h2>8. Changes to This Policy</h2>
+          <p>We may update this Privacy Policy periodically. The updated version will be posted on this page with a revised effective date, and material changes will be communicated within the app.</p>
+        </section>
+      </div>
+
+      <!-- ==================== TAB 3: 服务条款 ==================== -->
+      <div id="tab-terms" class="tab-panel">
+        <!-- 服务条款 中文版 -->
+        <section class="lang-section lang-zh" lang="zh-CN">
+          <h1>服务条款（Terms of Service）</h1>
+          <div class="meta-grid">
+            <span class="meta-item"><strong>产品名称：</strong>晓得布（Plackit）</span>
+            <span class="meta-item"><strong>开发者：</strong>笑鳐实验室（Dipturus Lab）</span>
+            <span class="meta-item"><strong>版本：</strong>1.0</span>
+            <span class="meta-item"><strong>生效日期：</strong>2026 年 12 月 22 日</span>
+            <span class="meta-item"><strong>联系邮箱：</strong><a href="mailto:support@dipturuslab.com">support@dipturuslab.com</a></span>
+          </div>
+
+          <div class="intro">
+            欢迎使用「晓得布（Plackit）」。下载、安装或使用本应用（Google Play Store、Apple App Store、Microsoft Store），即表示您已阅读、理解并同意受本服务条款约束。如果您不同意本条款，请停止使用本应用。
+          </div>
+
+          <h2>1. 服务内容</h2>
+          <p>「晓得布（Plackit）」是一款跨平台极简电子公告板工具，提供「接收端（公告板端）」与「发布端（发送端）」双端协同服务，主要包括：</p>
+          <ul>
+            <li>6 位编码快速配对及 15 分钟限时面对面多对多建群房间；</li>
+            <li>公告常亮展示、置顶提醒、标签筛选、子待办清单、图文发布及快捷常用语；</li>
+            <li>定时与过期发布、可见性控制（全部 / 私密 / 仅指定）及发布端屏蔽（软隐藏 / 硬屏蔽）；</li>
+            <li>语音播报（TTS）、待机屏保时钟与天气展示（数据由 Open-Meteo 提供）及 4 位 PIN 锁屏。</li>
+          </ul>
+
+          <h2>2. 账号与使用规范</h2>
+          <ul>
+            <li>您可以选择<strong>访客模式</strong>在设备本地直接使用，或通过电子邮箱注册账号以启用云端同步功能。</li>
+            <li>请妥善保管您的账号凭据、6 位配对码及 4 位锁屏 PIN 码。因您主动泄露配对码导致的非预期信息接收，您需自行承担责任（您可随时使用屏蔽或重置配对功能）。</li>
+            <li>您不得利用本应用发布、传输或存储任何违法、骚扰、诽谤、侵权、暴力、色情或恶意垃圾信息，亦不得尝试绕过系统安全限制、暴力枚举配对码或对服务器发起异常攻击。</li>
+          </ul>
+
+          <h2>3. 广告、付费与订阅</h2>
+          <ul>
+            <li><strong>免费版：</strong>提供基础本地与配对体验，接收端（公告板端）与发布端（发送端）均可能展示第三方广告。</li>
+            <li><strong>Pro 一次买断：</strong>一次性付费解锁指定高级权益（具体权益与价格以各应用商店及应用内页面显示为准）。</li>
+            <li><strong>云端订阅：</strong>按周期自动续订，解锁远端跨设备同步、历史消息留存、5 秒极速轮询及去广告等增强服务。</li>
+            <li><strong>自动续订与退款：</strong>订阅费用通过您的 Google / Apple / Microsoft 商店账户扣除，并将在当前周期结束前自动续订，除非您在到期前至少 24 小时在对应应用商店的订阅管理中关闭自动续订。退款规则以各应用商店官方政策为准。</li>
+          </ul>
+
+          <h2>4. 知识产权与用户内容</h2>
+          <ul>
+            <li>「晓得布（Plackit）」的软件界面、代码、图标、交互设计及品牌标识归笑鳐实验室（Dipturus Lab）所有。</li>
+            <li>您对您通过应用发布的内容（文字、图片等）保留所有权，并授予我们在提供服务所需范围内对其进行存储、压缩、加密传输及向您授权配对的接收端展示的必要许可。</li>
+          </ul>
+
+          <h2>5. 免责声明</h2>
+          <div class="highlight-box">
+            本服务按“现状”提供。受网络环境、设备休眠策略或第三方服务（如 Supabase、Open-Meteo、系统 TTS）影响，我们不保证实时同步、天气信息或语音播报绝对不中断或零延迟。请勿将本应用作为涉及人身安全、医疗急救等关键场景的唯一通知渠道。
+          </div>
+
+          <h2>6. 账号终止与条款更新</h2>
+          <ul>
+            <li>您可随时在应用内「设置 → 账号与隐私 → 永久注销/删除账号」永久注销账号并停止使用本服务。</li>
+            <li>若用户严重违反本条款或滥用服务器资源，我们保留暂停或终止相关账号及服务的权利。</li>
+            <li>我们可能因产品迭代或法规要求不时更新本条款，更新后的版本将在本页面公示并修改生效日期。</li>
+          </ul>
+
+          <h2>7. 联系我们</h2>
+          <p>如对本服务条款有任何疑问、建议或投诉，请通过邮箱联系我们：<a href="mailto:support@dipturuslab.com">support@dipturuslab.com</a>。</p>
+        </section>
+
+        <!-- Terms of Service English Version -->
+        <section class="lang-section lang-en" lang="en">
+          <h1>Terms of Service</h1>
+          <div class="meta-grid">
+            <span class="meta-item"><strong>App Name:</strong> Plackit (晓得布)</span>
+            <span class="meta-item"><strong>Developer:</strong> Dipturus Lab (笑鳐实验室)</span>
+            <span class="meta-item"><strong>Version:</strong> 1.0</span>
+            <span class="meta-item"><strong>Effective Date:</strong> December 22, 2026</span>
+            <span class="meta-item"><strong>Contact:</strong> <a href="mailto:support@dipturuslab.com">support@dipturuslab.com</a></span>
+          </div>
+
+          <div class="intro">
+            Welcome to Plackit (晓得布). By downloading, installing, or using the app on Google Play Store, Apple App Store, or Microsoft Store, you agree to be bound by these Terms of Service. If you do not agree with these terms, please discontinue use of the app.
+          </div>
+
+          <h2>1. The Service</h2>
+          <p>Plackit (晓得布) is a cross-platform minimalist digital bulletin board application offering Receiver (Board) and Sender modes, including:</p>
+          <ul>
+            <li>6-digit quick pairing and 15-minute temporary face-to-face group rooms;</li>
+            <li>Always-on announcement display, pinned reminders, tag filtering, sub-checklists, image attachments, and quick phrases;</li>
+            <li>Scheduled and expiring posts, visibility controls (All / Private / Selected), and sender-side soft-hide / hard-block controls;</li>
+            <li>Text-to-Speech (TTS), standby clock &amp; live weather (powered by Open-Meteo), and 4-digit PIN lock.</li>
+          </ul>
+
+          <h2>2. Accounts &amp; Acceptable Use</h2>
+          <ul>
+            <li>You may use core features locally in <strong>Guest Mode</strong> or register an email account to enable cloud sync features.</li>
+            <li>You are responsible for safeguarding your account credentials, 6-digit pairing codes, and 4-digit PIN. You can block unwanted senders or reset pairing at any time.</li>
+            <li>You agree not to transmit, publish, or store unlawful, harassing, defamatory, infringing, abusive, or spam content, nor attempt to bypass security controls, brute-force pairing codes, or disrupt our servers.</li>
+          </ul>
+
+          <h2>3. Ads, Purchases &amp; Subscriptions</h2>
+          <ul>
+            <li><strong>Free Tier:</strong> Offers core local and pairing features supported by third-party ads on both Receiver (Board) and Sender sides.</li>
+            <li><strong>Pro (One-Time Purchase):</strong> Unlocks specified advanced features with a single payment (exact features and pricing are displayed in each app store).</li>
+            <li><strong>Cloud Subscription:</strong> Recurring subscription unlocking remote cross-device sync, history retention, 5s fast polling, and ad removal.</li>
+            <li><strong>Auto-Renewal &amp; Refunds:</strong> Payments are handled by Google Play, Apple App Store, or Microsoft Store. Subscriptions renew automatically unless canceled at least 24 hours before the end of the current billing period in your store account settings. Refunds are governed by each store's official policies.</li>
+          </ul>
+
+          <h2>4. Intellectual Property &amp; User Content</h2>
+          <ul>
+            <li>All software, UI, code, icons, and branding of Plackit (晓得布) belong to Dipturus Lab (笑鳐实验室).</li>
+            <li>You retain ownership of your user-generated content (text, images, etc.) and grant us a limited license solely to store, compress, transmit, and display it to your authorized paired receivers as required to operate the service.</li>
+          </ul>
+
+          <h2>5. Disclaimer</h2>
+          <div class="highlight-box">
+            The service is provided "as is." Due to network conditions, OS battery/background restrictions, and third-party services (Supabase, Open-Meteo, system TTS), we do not guarantee uninterrupted or zero-latency delivery. Do not rely on Plackit as the sole notification channel for emergencies or safety-critical situations.
+          </div>
+
+          <h2>6. Termination &amp; Updates</h2>
+          <ul>
+            <li>You may permanently delete your account inside the app at any time via <strong>Settings → Account &amp; Privacy → Delete Account</strong>.</li>
+            <li>We reserve the right to suspend or terminate accounts that violate these Terms or abuse our infrastructure.</li>
+            <li>We may update these Terms periodically. Updated versions will be posted on this page with a revised effective date.</li>
+          </ul>
+
+          <h2>7. Contact Us</h2>
+          <p>If you have any questions or feedback regarding these Terms of Service, please contact us at <a href="mailto:support@dipturuslab.com">support@dipturuslab.com</a>.</p>
+        </section>
+      </div>
+    </main>
+
+    <footer>
+      &copy; 2026 笑鳐实验室 (Dipturus Lab). All rights reserved. &middot; <a href="mailto:support@dipturuslab.com">support@dipturuslab.com</a>
+    </footer>
+  </div>
+
+  <script>
+    (function initInteractiveEnhancements() {
+      const params = new URLSearchParams(window.location.search);
+      const langParam = params.get('lang');
+      if (langParam === 'en') {
+        const el = document.getElementById('lang-r-en');
+        if (el) el.checked = true;
+      } else if (langParam === 'zh') {
+        const el = document.getElementById('lang-r-zh');
+        if (el) el.checked = true;
+      }
+
+      const hash = window.location.hash.replace('#', '');
+      if (hash === 'guide' || hash === 'privacy' || hash === 'terms') {
+        const el = document.getElementById('tab-r-' + hash);
+        if (el) el.checked = true;
+      }
+
+      ['guide', 'privacy', 'terms'].forEach(tab => {
+        const radio = document.getElementById('tab-r-' + tab);
+        if (radio) {
+          radio.addEventListener('change', () => {
+            if (radio.checked && history.replaceState) {
+              history.replaceState(null, null, '#' + tab);
+            }
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+          });
+        }
+      });
+
+      ['zh', 'en'].forEach(lang => {
+        const radio = document.getElementById('lang-r-' + lang);
+        if (radio) {
+          radio.addEventListener('change', () => {
+            if (radio.checked) {
+              document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+            }
+          });
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
